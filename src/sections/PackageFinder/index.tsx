@@ -29,7 +29,7 @@ const needOptions: NeedOption[] = [
     packageId: "shaken-not-stirred",
     label: "Your vehicle needs a seasonal reset",
     description:
-      "A comprehensive interior and exterior detail designed to safely restore cleanliness, remove built-up contamination and add six months of paint protection—ideal for refreshing your vehicle and preparing it for ongoing maintenance.",
+      "A comprehensive interior and exterior detail designed to safely restore cleanliness, remove built-up contamination and add 3–6 months of paint, glass and alloy protection—ideal for refreshing your vehicle and preparing it for ongoing maintenance.",
   },
   {
     packageId: "no-time-to-die",
@@ -269,7 +269,7 @@ export const PackageFinder = () => {
                     rel="noopener noreferrer"
                     className="inline-block text-center text-white font-figtree text-sm font-medium py-3 px-4 rounded-lg bg-cta hover:bg-cta-dark border border-transparent transition w-full"
                   >
-                    Book Now
+                    {pkg.category === "machine-polishing" ? "Enquire About Your Vehicle" : "Book Now"}
                   </a>
                   <a
                     href={`/packages/${pkg.category}/${pkg.id}/`}

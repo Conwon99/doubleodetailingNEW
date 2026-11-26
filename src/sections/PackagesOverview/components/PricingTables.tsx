@@ -176,7 +176,7 @@ export const PricingTables = ({ packages }: PricingTablesProps) => {
           <TieredTable packages={tiered} />
           {hasUnitOnly && (
             <p className="mt-3 font-figtree text-[13px] text-gray-500">
-              *Three-year ceramic coatings are unit-only and need suitable curing conditions. Glass and alloy wheel faces are ceramic coated as standard; additional CARPRO glass and DLUX alloy coatings £100.
+              *Three-year ceramic coatings are unit-only and need suitable curing conditions. Every package includes a standard ceramic layer on glass and alloy wheel faces. For longer durability, upgrade to dedicated CARPRO glass and DLUX alloy coatings for £100.
             </p>
           )}
         </div>

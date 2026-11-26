@@ -12,14 +12,14 @@ export const ProcessSteps = () => {
       <ProcessCard
         imageUrl="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop"
         imageAlt="At your home or our unit"
-        title="02. Your place or ours."
+        title="02. Mobile & unit-based appointments."
         description="In season (weather permitting) we come to you with our own power and water. Otherwise, and for 3-year ceramic coatings, the work is done at our private unit in Killearn. Please remove any belongings from your vehicle before we begin."
       />
       <ProcessCard
         imageUrl="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop"
         imageAlt="Payment and completion"
         title="03. Payment & completion."
-        description="Payment can be settled upfront or at the time of service. Tell us if you'd like an invoice sent to your email. Timings and prices are based on a standard job; some vehicles may need more time or materials, which we'll discuss with you."
+        description="Payment can be settled upfront or at the time of service. An invoice is provided with every service. Timings and prices are based on a standard job; some vehicles may need more time or materials, which we'll discuss with you."
       />
     </div>
   );
