@@ -199,7 +199,7 @@ export const QuoteForm = () => {
 
           <div className="md:col-span-2">
             <label htmlFor="description" className="block text-sm font-medium text-gray-900 mb-2">
-              Description of Issue or Service Needed *
+              Tell Us About Your Vehicle *
             </label>
             <textarea
               id="description"

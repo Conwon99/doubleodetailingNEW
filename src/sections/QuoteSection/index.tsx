@@ -22,7 +22,7 @@ export const QuoteSection = ({ showTerms = true }: QuoteSectionProps) => {
             <h2 className="text-[44px] font-bold text-white tracking-[-1.44px] leading-[52px] md:text-7xl md:leading-[80px] font-refrigerator uppercase">
               Request a{" "}
               <span className="text-[44px] leading-[52px] font-refrigerator uppercase md:text-7xl md:leading-[80px]">
-                Free Quote
+                Free Personalised Quote
               </span>
             </h2>
             <p className="text-white/90 text-[15px] leading-6 mt-4 max-w-[600px] mx-auto md:text-base">

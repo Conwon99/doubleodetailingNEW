@@ -259,7 +259,7 @@ export const PackagesOverview = ({ headingAs = "h1" }: { headingAs?: "h1" | "h2"
                     Premium Detailing
                   </h4>
                   <p className="font-figtree text-[15px] text-gray-700 leading-6">
-                    A comprehensive interior and exterior reset designed to restore cleanliness, remove contamination and add six months of paint protection.
+                    A comprehensive interior and exterior reset designed to restore cleanliness, remove contamination and add 3–6 months of paint, glass and alloy protection.
                   </p>
                 </div>
 

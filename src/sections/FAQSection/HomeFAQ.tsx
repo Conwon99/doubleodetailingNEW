@@ -14,7 +14,7 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "Payment & Receipts",
     answer:
-      "Payment can be settled upfront or at the time of service, and please inform us if you would like a copy of the invoice provided to your email address.",
+      "Payment can be settled upfront or at the time of service, and an invoice is provided with every service.",
   },
   {
     question: "Time / Price",

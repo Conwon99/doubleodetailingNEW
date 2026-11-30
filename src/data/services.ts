@@ -14,7 +14,7 @@ export const services: Service[] = [
     slug: "machine-polishing",
     title: "Paint Correction and Gloss Enhancements",
     shortDescription:
-      "Professional paint correction and gloss enhancement to restore your vehicle's paintwork to showroom condition. We use premium products and proven techniques.",
+      "Professional paint correction and gloss enhancement, with every vehicle individually assessed to find the safest level of improvement for its paintwork. Professional-grade products and proven techniques.",
     imageUrl: "/Machine polishing.webp",
   },
   {

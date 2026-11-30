@@ -4,7 +4,7 @@ export const HeroText = () => {
       <div className="box-border caret-transparent gap-x-4 flex flex-col gap-y-4">
         <h1 className="text-[44px] font-bold box-border caret-transparent blur-0 tracking-[-1.44px] leading-[52px] md:text-7xl md:leading-[80px] font-refrigerator uppercase">
           <div>Car Detailing</div>
-          <div>&amp; Valeting</div>
+          <div>&amp; Ceramic Coatings</div>
           <div><span className="text-gray-400">Glasgow</span></div>
         </h1>
         <div className="text-base box-border caret-transparent blur-0 leading-[26px] md:text-lg font-figtree">

@@ -126,7 +126,7 @@ export const PackageCard = ({ package: pkg }: PackageCardProps) => {
             rel="noopener noreferrer"
             className="block w-full text-center text-white font-figtree text-sm font-medium py-3 px-4 rounded-lg bg-cta hover:bg-cta-dark border border-transparent transition"
           >
-            Book Now
+            {pkg.category === "machine-polishing" ? "Enquire About Your Vehicle" : "Book Now"}
           </a>
         </div>
       </div>

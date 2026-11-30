@@ -7,7 +7,7 @@ export const ProcessStepsCeramicCoatings = () => {
         imageUrl=""
         imageAlt="Preparation"
         title="01. Preparation."
-        description="We start with a thorough wash and, where needed, decontamination and paint correction. The surface must be clean and defect-free so the coating bonds properly and looks its best."
+        description="We start with a thorough wash and, where needed, decontamination and paint correction. Every vehicle is individually assessed to decide the safest level of paintwork improvement before coating, taking into account its condition, paint thickness and existing defects. The surface must be fully clean so the coating bonds properly."
       />
       <ProcessCard
         imageUrl=""
@@ -19,13 +19,13 @@ export const ProcessStepsCeramicCoatings = () => {
         imageUrl=""
         imageAlt="Application"
         title="03. Application."
-        description="We apply the ceramic coating in a controlled way, panel by panel, following the product’s cure times. Our mobile setup allows us to work in a suitable environment for best results."
+        description="We apply the ceramic coating in a controlled way, panel by panel, following the product’s cure times. All ceramic coatings are applied at our private unit in Killearn, where we can control the environment for application and curing."
       />
       <ProcessCard
         imageUrl=""
         imageAlt="Curing"
         title="04. Curing & aftercare."
-        description="The coating needs time to cure. We’ll explain how long to avoid washing or rain, and how to look after it so your protection lasts for the full 1- or 2-year period."
+        description="The coating needs time to cure. We’ll explain how long to avoid washing or rain, and how to look after it so your protection lasts for up to 12 months, 2 years or 3 years, subject to correct maintenance."
       />
     </div>
   );

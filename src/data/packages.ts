@@ -237,7 +237,7 @@ export const packagesData: PackageData[] = [
   {
     id: "shaken-not-stirred",
     category: "deep-clean",
-    title: "FULL DETAILED VALET",
+    title: "FULL DETAIL & PROTECTION",
     tagline: "SHAKEN, NOT STIRRED",
     summary:
       "A comprehensive interior and exterior reset for vehicles requiring more than routine maintenance. Thorough cleaning, decontamination and a light hand-applied all-in-one polish help prepare the vehicle for easier ongoing upkeep.",

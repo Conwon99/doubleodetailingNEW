@@ -24,7 +24,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 imageUrl="/Machine polishing.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Paint Correction and Gloss Enhancements"
-                description="Professional paint correction and gloss enhancement to restore your vehicle's paintwork to showroom condition. We use premium products and proven techniques."
+                description="Professional paint correction and gloss enhancement, with every vehicle individually assessed to find the safest level of improvement for its paintwork. Professional-grade products and proven techniques."
                 iconUrl="https://c.animaapp.com/mkllold3CHU3xz/assets/icon-5.svg"
                 iconAlt="Icon"
               />
@@ -51,7 +51,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 imageUrl="/Deep clean detailing.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Car Valeting"
-                description="Mobile and full car valets from £50, with safe hand-wash methods, proper interior cleaning and paint protection on every valet."
+                description="Exterior maintenance washes from £50 and full interior and exterior valets from £180, using safe hand-wash methods with paint protection on every valet."
                 iconUrl="https://c.animaapp.com/mkllold3CHU3xz/assets/icon-5.svg"
                 iconAlt="Icon"
               />
