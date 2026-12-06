@@ -39,14 +39,18 @@ const title = [
 const description =
   pkg.summary.slice(0, 155) + (pkg.summary.length > 155 ? "…" : "");
 const canonical = `https://doubleodetailing.co.uk/packages/${categoryId}/${pkg.id}/`;
-const casinoRoyaleGallery =
-  pkg.id === "casino-royale"
-    ? [
-        "/packages/casino-royale-gallery-1.jpeg",
-        "/packages/casino-royale-gallery-2.jpeg",
-        "/packages/casino-royale-gallery-3.jpeg",
-      ]
-    : [];
+const packageGalleries: Record<string, { src: string; alt: string }[]> = {
+  "casino-royale": [
+    { src: "/packages/casino-royale-gallery-1.jpeg", alt: "Casino Royale photo 1" },
+    { src: "/packages/casino-royale-gallery-2.jpeg", alt: "Casino Royale photo 2" },
+    { src: "/packages/casino-royale-gallery-3.jpeg", alt: "Casino Royale photo 3" },
+  ],
+  "no-time-to-die": [
+    { src: "/packages/no-time-to-die-gallery-bmw-5-series.webp", alt: "Grey BMW 5 Series Touring after a No Time to Die gloss enhancement" },
+    { src: "/packages/no-time-to-die-gallery-mercedes-glc.webp", alt: "White Mercedes-Benz GLC after a No Time to Die gloss enhancement" },
+  ],
+};
+const packageGallery = packageGalleries[pkg.id] ?? [];
 ---
 
 <Layout
@@ -78,15 +82,15 @@ const casinoRoyaleGallery =
           <div class="max-w-[640px] mx-auto">
             <PackageCard package={pkg} client:load />
           </div>
-          {casinoRoyaleGallery.length > 0 && (
+          {packageGallery.length > 0 && (
             <div class="mt-8 max-w-[980px] mx-auto">
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-5">
-                {casinoRoyaleGallery.map((src, index) => (
+              <div class={`grid grid-cols-1 gap-4 md:gap-5 ${packageGallery.length === 2 ? "md:grid-cols-2" : "md:grid-cols-3"}`}>
+                {packageGallery.map(({ src, alt }) => (
                   <div class="rounded-lg overflow-hidden border border-neutral-200 bg-white">
                     <img
                       src={src}
-                      alt={`Casino Royale photo ${index + 1}`}
-                      class="w-full h-full object-cover aspect-[4/3]"
+                      alt={alt}
+                      class={`w-full h-full object-cover ${packageGallery.length === 2 ? "aspect-[4/5]" : "aspect-[4/3]"}`}
                       loading="lazy"
                     />
                   </div>

@@ -127,7 +127,7 @@ export const packagesData: PackageData[] = [
     note:
       "Prices assume vehicles in average condition. Neglected, heavily contaminated or oversized vehicles may require a separate quote. Three-year ceramic coatings are unit-only and need suitable curing conditions. Durability depends on usage and maintenance.",
     durationDisplay: "Full Day Service | Unit Appointment",
-    imageUrl: "/packages/gloss-enhancement.jpeg",
+    imageUrl: "/packages/no-time-to-die-mini.webp",
     pricingTiers: [
       {
         label: "12 Month – CARPRO Aqua",
@@ -214,7 +214,7 @@ export const packagesData: PackageData[] = [
     note:
       "Prices assume vehicles in average condition; neglected, heavily contaminated and oversized vehicles may require a separate quote. Correction results depend on defects, paint thickness and condition. Three-year coatings require suitable unit curing. Durability depends on usage and maintenance.",
     durationDisplay: "Two–Three Days | Unit Appointment",
-    imageUrl: "/packages/single-stage-paint-correction.jpeg",
+    imageUrl: "/packages/casino-royale-vw-passat-r36.webp",
     pricingTiers: [
       {
         label: "12 Month – CARPRO Lite 2.0",

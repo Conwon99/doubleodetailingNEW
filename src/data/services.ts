@@ -22,21 +22,21 @@ export const services: Service[] = [
     title: "Ceramic Coatings",
     shortDescription:
       "Long-lasting ceramic coating protection for your vehicle. Provides superior protection against UV rays, chemicals, and environmental damage.",
-    imageUrl: "/Ceramic coating.webp",
+    imageUrl: "/services/ceramic-coatings-mini.webp",
   },
   {
     slug: "deep-cleans",
     title: "Full Detail & Protection",
     shortDescription:
       "Our most comprehensive deep clean. A thorough interior and exterior detail with decontamination and long-lasting protection to restore your vehicle's appearance inside and out.",
-    imageUrl: "/Deep clean detailing.webp",
+    imageUrl: "/services/full-detail-bentley.webp",
   },
   {
     slug: "maintenance",
     title: "Maintenance",
     shortDescription:
       "Regular maintenance packages to keep your vehicle in pristine condition. Protect your investment with our ongoing care programs.",
-    imageUrl: "/Maintenance.webp",
+    imageUrl: "/services/maintenance-mazda.webp",
   },
   {
     slug: "headlight-restoration",
