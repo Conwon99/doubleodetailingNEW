@@ -30,7 +30,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
               />
               <ServiceCard
                 href="/ceramic-coatings/"
-                imageUrl="/Ceramic coating.webp"
+                imageUrl="/services/ceramic-coatings-mini.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Ceramic Coatings"
                 description="Long-lasting ceramic coating protection for your vehicle. Provides superior protection against UV rays, chemicals, and environmental damage."
@@ -39,7 +39,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
               />
               <ServiceCard
                 href="/deep-cleans/"
-                imageUrl="/Deep clean detailing.webp"
+                imageUrl="/services/full-detail-bentley.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Full Detail & Protection"
                 description="Our most comprehensive deep clean. A thorough interior and exterior detail with decontamination and long-lasting protection to restore your vehicle's appearance inside and out."
@@ -48,7 +48,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
               />
               <ServiceCard
                 href="/car-valeting/"
-                imageUrl="/Deep clean detailing.webp"
+                imageUrl="/services/car-valeting-im6-interior.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Car Valeting"
                 description="Exterior maintenance washes from £50 and full interior and exterior valets from £180, using safe hand-wash methods with paint protection on every valet."
@@ -57,7 +57,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
               />
               <ServiceCard
                 href="/maintenance/"
-                imageUrl="/Maintenance.webp"
+                imageUrl="/services/maintenance-mazda.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Maintenance"
                 description="Regular maintenance packages to keep your vehicle in pristine condition. Protect your investment with our ongoing care programs."
