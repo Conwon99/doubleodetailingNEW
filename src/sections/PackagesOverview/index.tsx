@@ -189,9 +189,9 @@ export const PackagesOverview = ({ headingAs = "h1" }: { headingAs?: "h1" | "h2"
               <ul className="space-y-3 list-none pl-0">
                 <li>
                   <span className="font-refrigerator uppercase text-base md:text-lg font-bold text-black">
-                    Headlight Restoration{" "}
+                    Headlight Polishing & Protection{" "}
                     <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">
-                      (Starts from £80)
+                      (£90–£250, depending on condition)
                     </span>
                   </span>
                   <span className="font-figtree text-[15px] text-gray-700 leading-6">
@@ -201,7 +201,7 @@ export const PackagesOverview = ({ headingAs = "h1" }: { headingAs?: "h1" | "h2"
                 </li>
                 <li>
                   <span className="font-refrigerator uppercase text-base md:text-lg font-bold text-black">
-                    Soft Top Clean & Protection{" "}
+                    Soft Top Cleaning & Proofing{" "}
                     <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">
                       (Starts from £140)
                     </span>
@@ -215,7 +215,7 @@ export const PackagesOverview = ({ headingAs = "h1" }: { headingAs?: "h1" | "h2"
                   <span className="font-refrigerator uppercase text-base md:text-lg font-bold text-black">
                     Engine Bay Detailing{" "}
                     <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">
-                      (Starts from £50)
+                      (Starts from £75)
                     </span>
                   </span>
                   <span className="font-figtree text-[15px] text-gray-700 leading-6">

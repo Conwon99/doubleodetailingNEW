@@ -276,7 +276,7 @@ export const packagesData: PackageData[] = [
     extras: {
       heading: "OPTIONAL ADD-ONS",
       items: [
-        "Engine Bay Detail – Starts from £50",
+        "Engine Bay Detail – Starts from £75",
         "Ozone Odour Treatment – POA",
         "Excessive Pet Hair Removal – POA",
       ],

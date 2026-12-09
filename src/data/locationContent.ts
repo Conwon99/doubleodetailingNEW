@@ -124,7 +124,7 @@ export const locationContent: Record<string, LocationContent> = {
   bishopbriggs: {
     milesFromWorkshop: 10.7,
     heading: "Detailing in Bishopbriggs",
-    metaDescription: "Mobile car valeting and detailing in Bishopbriggs, Kirkintilloch and Lenzie. Headlight restoration from £80, maintenance valets from £80 and full valets from £180.",
+    metaDescription: "Mobile car valeting and detailing in Bishopbriggs, Kirkintilloch and Lenzie. Headlight polishing from £90, maintenance valets from £80 and full valets from £180.",
     paragraphs: [
       "Bishopbriggs is on the north edge of Glasgow, about eleven miles south-east of our Killearn workshop, and we also cover nearby Kirkintilloch, Lenzie and Torrance.",
       "Cars here tend to rack up motorway miles on the M80 and through the city, which means traffic film, brake dust baked onto the wheels and headlights that have gone yellow and cloudy. Headlight restoration brings cloudy lenses back to clear, and a mobile maintenance valet every few weeks keeps a daily driver clean without having to go near a brush car wash.",
