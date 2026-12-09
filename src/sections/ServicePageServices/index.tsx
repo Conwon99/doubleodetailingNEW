@@ -72,7 +72,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
               <ul className="space-y-3 list-none pl-0">
                 <li>
                   <span className="font-refrigerator uppercase text-base md:text-lg font-bold text-black">
-                    <a href="/headlight-restoration/" className="underline decoration-1 underline-offset-4 hover:no-underline">Headlight Restoration</a> <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">(Starts from £80)</span>
+                    <a href="/headlight-restoration/" className="underline decoration-1 underline-offset-4 hover:no-underline">Headlight Polishing & Protection</a> <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">(£90–£250, depending on condition)</span>
                   </span>
                   <span className="font-figtree text-[15px] text-gray-700 leading-6">
                     {" "}
@@ -81,7 +81,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 </li>
                 <li>
                   <span className="font-refrigerator uppercase text-base md:text-lg font-bold text-black">
-                    <a href="/soft-top-restoration/" className="underline decoration-1 underline-offset-4 hover:no-underline">Soft Top Clean & Protection</a> <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">(Starts from £140)</span>
+                    <a href="/soft-top-restoration/" className="underline decoration-1 underline-offset-4 hover:no-underline">Soft Top Cleaning & Proofing</a> <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">(Starts from £140)</span>
                   </span>
                   <span className="font-figtree text-[15px] text-gray-700 leading-6">
                     {" "}
@@ -99,7 +99,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 </li>
                 <li>
                   <span className="font-refrigerator uppercase text-base md:text-lg font-bold text-black">
-                    <a href="/engine-bay-detailing/" className="underline decoration-1 underline-offset-4 hover:no-underline">Engine Bay Detailing</a> <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">(Starts from £50)</span>
+                    <a href="/engine-bay-detailing/" className="underline decoration-1 underline-offset-4 hover:no-underline">Engine Bay Detailing</a> <span className="font-normal normal-case text-[13px] md:text-sm text-gray-600">(Starts from £75)</span>
                   </span>
                   <span className="font-figtree text-[15px] text-gray-700 leading-6">
                     {" "}

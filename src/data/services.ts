@@ -40,17 +40,17 @@ export const services: Service[] = [
   },
   {
     slug: "headlight-restoration",
-    title: "Headlight Restoration",
+    title: "Headlight Polishing & Protection",
     shortDescription:
       "Restore cloudy or yellowed headlights for improved visibility and a like-new appearance. Professional polishing and UV protection.",
-    imageUrl: "/Headlights restoration.webp",
+    imageUrl: "/services/headlight-polishing-before-after-mini.webp",
   },
   {
     slug: "soft-top-restoration",
-    title: "Soft Top Clean & Protection",
+    title: "Soft Top Cleaning & Proofing",
     shortDescription:
       "Revive and protect convertible and soft tops with specialist cleaning, restoration, and durable coating for lasting finish.",
-    imageUrl: "/Soft top restoration.jpg",
+    imageUrl: "/services/soft-top-cleaning-proofing-beading.webp",
   },
   {
     slug: "interior-fabric-coating",
@@ -64,7 +64,7 @@ export const services: Service[] = [
     title: "Engine Bay Detailing",
     shortDescription:
       "Thorough cleaning and dressing of the engine bay. Safe, professional treatment to showcase and protect under-bonnet areas.",
-    imageUrl: "/Engine detailing.webp",
+    imageUrl: "/services/engine-bay-detailing-bmw-m4.webp",
   },
 ];
 
