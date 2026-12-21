@@ -292,3 +292,6 @@
 /balfron/*  /balfron/  301
 /bearsden/*  /bearsden/  301
 /milngavie/*  /milngavie/  301
+
+/packages/maintenance/007  /maintenance/#packages  301
+/packages/maintenance/007/  /maintenance/#packages  301

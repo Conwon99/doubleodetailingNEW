@@ -14,22 +14,16 @@ type NeedOption = { packageId: string; label: string; description: string };
 
 const needOptions: NeedOption[] = [
   {
-    packageId: "007",
-    label: "Routine upkeep wash",
-    description:
-      "Your vehicle is generally well kept and just needs a safe, regular wash to stay that way.",
-  },
-  {
     packageId: "spectre",
-    label: "Deeper refresh for a well-kept vehicle",
+    label: "Regular upkeep for a well-kept vehicle",
     description:
-      "A more thorough interior and exterior reset. Suitable for vehicles already brought up to standard and maintained regularly.",
+      "A regular interior and exterior valet to preserve your vehicle's appearance and existing protection. Recommended every 4–8 weeks for vehicles already in good condition.",
   },
   {
     packageId: "shaken-not-stirred",
     label: "Your vehicle needs a seasonal reset",
     description:
-      "A comprehensive interior and exterior detail designed to safely restore cleanliness, remove built-up contamination and add 3–6 months of paint, glass and alloy protection—ideal for refreshing your vehicle and preparing it for ongoing maintenance.",
+      "A comprehensive interior and exterior deep clean designed to restore cleanliness, enhance gloss and protect your vehicle, with an 8–12 month paint protection upgrade available—ideal for refreshing your vehicle and preparing it for ongoing maintenance.",
   },
   {
     packageId: "no-time-to-die",

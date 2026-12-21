@@ -108,19 +108,40 @@ const TieredTable = ({ packages }: PricingTablesProps) => (
 );
 
 /** Single-price packages: one row per package */
+type SimpleRow = { key: string; name: string; sub?: string; prices: SizePricing };
+
+/** Each package's base row, plus a row for its upgrade (e.g. Shaken, Not Stirred Plus) */
+const toSimpleRows = (packages: PackageData[]): SimpleRow[] =>
+  packages.flatMap((pkg) => {
+    const rows: SimpleRow[] = [
+      { key: pkg.id, name: pkg.tagline ?? pkg.title, sub: pkg.tagline ? toTitleCase(pkg.title) : undefined, prices: pkg.pricingBySize! },
+    ];
+    if (pkg.upgrade) {
+      rows.push({ key: `${pkg.id}-plus`, name: `${pkg.tagline ?? pkg.title} PLUS`, sub: "With 8–12 month paint protection (+£60)", prices: pkg.upgrade.prices });
+    }
+    return rows;
+  });
+
+const RowName = ({ row }: { row: SimpleRow }) => (
+  <>
+    <span className="block font-figtree font-bold text-[14px] uppercase text-black">{row.name}</span>
+    {row.sub && <span className="block font-figtree font-semibold text-[13px] text-gray-500">{row.sub}</span>}
+  </>
+);
+
 const SimpleTable = ({ packages }: PricingTablesProps) => (
   <div>
     {/* Mobile: stacked cards */}
     <div className="flex flex-col gap-3 md:hidden">
-      {packages.map((pkg) => (
-        <div key={pkg.id} className="rounded-lg border border-neutral-200 bg-white p-4">
-          <PackageName pkg={pkg} />
+      {toSimpleRows(packages).map((row) => (
+        <div key={row.key} className="rounded-lg border border-neutral-200 bg-white p-4">
+          <RowName row={row} />
           <div className="mt-3 grid grid-cols-2 gap-x-3 gap-y-1">
             {SIZE_LABELS.map(({ key, label }) => (
               <div key={key} className="flex items-baseline justify-between gap-2">
                 <span className="font-figtree text-xs text-gray-600">{label}</span>
                 <span className="font-figtree text-sm font-medium text-black">
-                  {pkg.pricingBySize?.[key]}
+                  {row.prices[key]}
                 </span>
               </div>
             ))}
@@ -143,14 +164,14 @@ const SimpleTable = ({ packages }: PricingTablesProps) => (
           </tr>
         </thead>
         <tbody>
-          {packages.map((pkg, i) => (
-            <tr key={pkg.id} className={i % 2 === 0 ? "bg-white" : "bg-neutral-100"}>
+          {toSimpleRows(packages).map((row, i) => (
+            <tr key={row.key} className={i % 2 === 0 ? "bg-white" : "bg-neutral-100"}>
               <td className={`${cellClass} border-r`}>
-                <PackageName pkg={pkg} />
+                <RowName row={row} />
               </td>
               {SIZE_LABELS.map(({ key }) => (
                 <td key={key} className={`${cellClass} border-r last:border-r-0`}>
-                  {pkg.pricingBySize?.[key]}
+                  {row.prices[key]}
                 </td>
               ))}
             </tr>
@@ -185,7 +206,7 @@ export const PricingTables = ({ packages }: PricingTablesProps) => {
       {simple.length > 0 && (
         <div>
           <h3 className="font-figtree text-xl md:text-2xl font-bold text-black mb-4">
-            Premium Detailing &amp; Maintenance
+            Premium &amp; Maintenance Valeting
           </h3>
           <SimpleTable packages={simple} />
         </div>
