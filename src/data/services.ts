@@ -26,16 +26,16 @@ export const services: Service[] = [
   },
   {
     slug: "deep-cleans",
-    title: "Full Detail & Protection",
+    title: "Premium Full Valeting",
     shortDescription:
-      "Our most comprehensive deep clean. A thorough interior and exterior detail with decontamination and long-lasting protection to restore your vehicle's appearance inside and out.",
+      "A comprehensive interior and exterior deep clean that restores cleanliness, enhances gloss and protects your vehicle, with an 8–12 month paint protection upgrade available.",
     imageUrl: "/services/full-detail-bentley.webp",
   },
   {
     slug: "maintenance",
-    title: "Maintenance",
+    title: "Maintenance Valeting",
     shortDescription:
-      "Regular maintenance packages to keep your vehicle in pristine condition. Protect your investment with our ongoing care programs.",
+      "A regular interior and exterior valet that preserves your vehicle's appearance, condition and existing protection. Recommended every 4–8 weeks.",
     imageUrl: "/services/maintenance-mazda.webp",
   },
   {

@@ -8,7 +8,7 @@ export const WhyChooseDeepCleanSection = () => {
               <img
                 src="/Deep clean detailing.webp"
                 sizes="(max-width: 767px) 100vw, 700px"
-                alt="Double O Detailing - Full Detail & Protection"
+                alt="Double O Detailing - Premium Full Valeting"
                 className="box-border caret-transparent inline-block h-full max-w-full object-cover w-full"
               />
             </div>

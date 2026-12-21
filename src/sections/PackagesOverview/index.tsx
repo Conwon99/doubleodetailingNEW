@@ -247,19 +247,19 @@ export const PackagesOverview = ({ headingAs = "h1" }: { headingAs?: "h1" | "h2"
               <div className="flex flex-col gap-6">
                 <div>
                   <h4 className="font-refrigerator uppercase text-lg md:text-xl font-bold text-black mb-2">
-                    Maintenance
+                    Maintenance Valeting
                   </h4>
                   <p className="font-figtree text-[15px] text-gray-700 leading-6">
-                    Designed for vehicles already brought up to a high standard and requiring safe, regular upkeep.
+                    A regular interior and exterior valet for vehicles already in good condition, recommended every 4–8 weeks to preserve their appearance and existing protection.
                   </p>
                 </div>
 
                 <div>
                   <h4 className="font-refrigerator uppercase text-lg md:text-xl font-bold text-black mb-2">
-                    Premium Detailing
+                    Premium Valeting
                   </h4>
                   <p className="font-figtree text-[15px] text-gray-700 leading-6">
-                    A comprehensive interior and exterior reset designed to restore cleanliness, remove contamination and add 3–6 months of paint, glass and alloy protection.
+                    A comprehensive interior and exterior deep clean designed to restore cleanliness, enhance gloss and protect your vehicle, with an 8–12 month paint protection upgrade available.
                   </p>
                 </div>
 
@@ -277,7 +277,7 @@ export const PackagesOverview = ({ headingAs = "h1" }: { headingAs?: "h1" | "h2"
                     Unit & Mobile Services
                   </h4>
                   <p className="font-figtree text-[15px] text-gray-700 leading-6">
-                    Valets and maintenance washes are available as mobile appointments. Gloss enhancement, paint correction and ceramic coatings are carried out at our private detailing unit.
+                    Valets are available as mobile appointments or at our unit. Gloss enhancement, paint correction and ceramic coatings are carried out at our private detailing unit.
                   </p>
                 </div>
               </div>

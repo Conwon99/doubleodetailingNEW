@@ -41,17 +41,8 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 href="/deep-cleans/"
                 imageUrl="/services/full-detail-bentley.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
-                title="Full Detail & Protection"
-                description="Our most comprehensive deep clean. A thorough interior and exterior detail with decontamination and long-lasting protection to restore your vehicle's appearance inside and out."
-                iconUrl="https://c.animaapp.com/mkllold3CHU3xz/assets/icon-5.svg"
-                iconAlt="Icon"
-              />
-              <ServiceCard
-                href="/car-valeting/"
-                imageUrl="/services/car-valeting-im6-interior.webp"
-                imageSizes="(max-width: 767px) 100vw, 740px"
-                title="Car Valeting"
-                description="Exterior maintenance washes from £50 and full interior and exterior valets from £180, using safe hand-wash methods with paint protection on every valet."
+                title="Premium Full Valeting"
+                description="A comprehensive interior and exterior deep clean that restores cleanliness, enhances gloss and protects your vehicle, with an 8–12 month paint protection upgrade available."
                 iconUrl="https://c.animaapp.com/mkllold3CHU3xz/assets/icon-5.svg"
                 iconAlt="Icon"
               />
@@ -59,8 +50,8 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 href="/maintenance/"
                 imageUrl="/services/maintenance-mazda.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
-                title="Maintenance"
-                description="Regular maintenance packages to keep your vehicle in pristine condition. Protect your investment with our ongoing care programs."
+                title="Maintenance Valeting"
+                description="A regular interior and exterior valet that preserves your vehicle's appearance, condition and existing protection. Recommended every 4–8 weeks."
                 iconUrl="https://c.animaapp.com/mkllold3CHU3xz/assets/icon-5.svg"
                 iconAlt="Icon"
               />

@@ -83,6 +83,27 @@ export const PackageCard = ({ package: pkg }: PackageCardProps) => {
           )}
         </div>
 
+        {/* Paid upgrade (e.g. Shaken, Not Stirred Plus) */}
+        {pkg.upgrade && (
+          <div className="mt-6 p-4 md:p-5 rounded-lg border-2 border-white bg-white/10">
+            <p className="font-refrigerator uppercase text-xs tracking-wide text-neutral-300">
+              Upgrade to &ldquo;{pkg.tagline ?? pkg.title} Plus&rdquo;
+            </p>
+            <h4 className="mt-1 font-refrigerator uppercase text-lg md:text-xl font-bold text-white leading-tight">
+              {pkg.upgrade.heading}
+            </h4>
+            <p className="mt-2 font-figtree text-sm text-neutral-200">{pkg.upgrade.description}</p>
+            <ul className="mt-3 space-y-1.5">
+              {pkg.upgrade.benefits.map((item, i) => (
+                <li key={i} className="font-figtree text-sm font-semibold text-white flex gap-2">
+                  <span className="text-white shrink-0">✓</span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         {/* Note (maintenance prerequisite) */}
         {pkg.note && (
           <div className="mt-5 p-3 bg-neutral-800/60 rounded-lg border border-neutral-700">

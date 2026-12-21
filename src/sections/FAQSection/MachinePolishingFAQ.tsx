@@ -14,7 +14,7 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "Can you polish my car at my home or workplace?",
     answer:
-      "Paint correction and gloss enhancement are carried out at our Killearn unit, where we can control the lighting and let the ceramic coating cure properly. Valets and maintenance washes are available as mobile appointments, seasonally and weather permitting.",
+      "Paint correction and gloss enhancement are carried out at our Killearn unit, where we can control the lighting and let the ceramic coating cure properly. Valets are available as mobile appointments, seasonally and weather permitting.",
   },
   {
     question: "Do I need a ceramic coating after polishing?",

@@ -4,12 +4,12 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "How much does a mobile valet cost?",
     answer:
-      "Our Exterior Safe Wash (007) starts from £50 and our Maintenance Detail (Spectre), which covers the interior as well, starts from £80. Prices depend on vehicle size.",
+      "Our Maintenance Valet (Spectre), covering the interior and exterior, starts from £80 for a small car, £90 medium, £100 large and £120 XL.",
   },
   {
     question: "Do you maintain ceramic-coated cars?",
     answer:
-      "Yes. Our maintenance washes use coating-safe products and methods, which helps a ceramic coating keep its gloss and water-beading for longer.",
+      "Yes. Our maintenance valets use coating-safe products and methods, which helps a ceramic coating keep its gloss and water-beading for longer.",
   },
   {
     question: "What is a maintenance package?",
@@ -19,12 +19,12 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: "How often should I book maintenance?",
     answer:
-      "It depends on how you use the car and the level of protection you have. Monthly or every 6–8 weeks is common. We can suggest a schedule based on your package and usage when you book.",
+      "It depends on how you use the car and the level of protection you have. We recommend every 4–8 weeks. We can suggest a schedule based on your package and usage when you book.",
   },
   {
     question: "Do I need to have had a full detail first?",
     answer:
-      "Maintenance is most beneficial after a full detail or coating, but we can also provide standalone maintenance washes. If your car hasn't been detailed recently, we may recommend a deep clean or detail first so the maintenance has a good base to work from.",
+      "Maintenance is most beneficial after a full detail or coating, but if your car hasn't been cleaned properly recently, we may recommend a Premium Full Valet first so the maintenance has a good base to work from.",
   },
   {
     question: "Do you come to my location?",

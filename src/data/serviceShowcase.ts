@@ -406,7 +406,7 @@ export const fullDetail: ServiceShowcase = {
       title: "Mercedes-Benz GLE",
       services: "Full detail, ceramic coating refresh",
       intro:
-        "This Mercedes-Benz GLE demonstrates how a Full Detail can also benefit vehicles already protected with a ceramic coating. Over time, road film and contamination can build up on the surface, reducing the coating's water-repellent behaviour and making it appear less effective.",
+        "This Mercedes-Benz GLE demonstrates how a Premium Full Valet can also benefit vehicles already protected with a ceramic coating. Over time, road film and contamination can build up on the surface, reducing the coating's water-repellent behaviour and making it appear less effective.",
       bulletGroups: [
         {
           items: [
@@ -444,19 +444,19 @@ export const fullDetail: ServiceShowcase = {
   ],
   faqs: [
     {
-      question: "What's included in a Full Detail?",
+      question: "What's included in a Premium Full Valet?",
       answer:
-        "A comprehensive interior and exterior clean, including exterior decontamination, interior deep cleaning and a hand-applied protection with up to three months' paint protection.",
+        "A comprehensive interior and exterior deep clean, including full chemical decontamination, carpet and mat extraction, interior detailing and a ceramic hand polish with paint protection. An 8–12 month paint protection upgrade is available for £60.",
     },
     {
-      question: "What's the difference between a Full Detail and Maintenance Detail?",
+      question: "What's the difference between a Premium Full Valet and a Maintenance Valet?",
       answer:
-        "A Full Detail is designed to bring a vehicle up to a higher cleanliness standard. Maintenance Details are for vehicles already in good condition that require regular upkeep.",
+        "A Premium Full Valet is designed to bring a vehicle up to a higher cleanliness standard. Maintenance Valets are for vehicles already in good condition that need regular upkeep every 4–8 weeks.",
     },
     {
-      question: "Can you Full Detail a ceramic-coated vehicle?",
+      question: "Can you full valet a ceramic-coated vehicle?",
       answer:
-        "Yes. A Full Detail can help remove accumulated contamination and refresh the appearance and water-repellent performance of an existing coating, where the coating remains in good condition.",
+        "Yes. A Premium Full Valet can help remove accumulated contamination and refresh the appearance and water-repellent performance of an existing coating, where the coating remains in good condition.",
     },
     {
       question: "What if my vehicle is particularly dirty?",

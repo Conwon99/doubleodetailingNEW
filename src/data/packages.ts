@@ -55,6 +55,15 @@ export type PackageData = {
   pricingBySize?: SizePricing;
   /** Per-vehicle-size pricing for multi-tier packages (e.g. Casino Royale 2-Year/3-Year) */
   pricingTiers?: PricingTier[];
+  /** Optional paid upgrade shown as a bold block on the card and as an extra pricing row */
+  upgrade?: {
+    heading: string;
+    description: string;
+    benefits: string[];
+    /** Label for the upgraded package's row in pricing tables */
+    rowLabel: string;
+    prices: SizePricing;
+  };
 };
 
 export const PRICE_DISCLAIMER_TEXT =
@@ -237,41 +246,37 @@ export const packagesData: PackageData[] = [
   {
     id: "shaken-not-stirred",
     category: "deep-clean",
-    title: "FULL DETAIL & PROTECTION",
+    title: "PREMIUM FULL VALET",
     tagline: "SHAKEN, NOT STIRRED",
     summary:
-      "A comprehensive interior and exterior reset for vehicles requiring more than routine maintenance. Thorough cleaning, decontamination and a light hand-applied all-in-one polish help prepare the vehicle for easier ongoing upkeep.",
+      "A comprehensive interior and exterior deep clean designed to restore cleanliness, enhance paintwork gloss and provide protection. Ideal for vehicles requiring more than routine maintenance, leaving your vehicle looking refreshed, feeling cleaner and easier to maintain.\n\n8–12 month paint protection upgrade available.",
     sections: [
       {
         heading: "EXTERIOR",
         items: [
-          "Multi-stage exterior safe wash",
-          "Wheels, arches & exhaust tips deep cleaned",
-          "Chemical decontamination including iron, tar & sap removal as required",
-          "Light clay treatment where necessary",
-          "Light hand application of paint protection (3 to 6 months paint, glass & alloy protection)",
-          "Tyres, exterior trims & arches finished",
-          "Spot-free drying",
+          "Thorough pre-wash and safe contact wash",
+          "Wheels, tyres and arches deep cleaned",
+          "Door shuts cleaned and protected",
+          "Full chemical decontamination",
+          "Gentle clay treatment where required",
+          "Ceramic hand polish and paint protection",
+          "Exterior glass cleaned and polished",
+          "Tyres and exterior trim dressed",
         ],
       },
       {
         heading: "INTERIOR",
         items: [
-          "Deep vacuum including boot",
-          "Compressed-air dust removal where appropriate",
-          "Thorough cleaning of interior surfaces, vents, switches & consoles",
-          "Carpets & mats shampooed & extracted as required",
-          "Seats & upholstery detailed",
-          "UV-protective interior dressing where appropriate",
-          "Interior & exterior glass cleaned",
-          "Door shuts & jambs deep cleaned",
+          "Thorough interior and boot vacuum",
+          "Carpets and floor mats deep cleaned and extracted",
+          "Fabric upholstery cleaned",
+          "Leather upholstery cleaned with the correct cleaner and conditioned where appropriate",
+          "Dashboard, plastics and interior trim cleaned and dressed",
+          "Vents, switches, buttons, crevices and storage compartments cleaned",
+          "Interior glass polished",
+          "Interior finishing touches",
         ],
       },
-    ],
-    idealFor: [
-      "Vehicles needing a comprehensive interior and exterior reset",
-      "Owners preparing to join a regular maintenance schedule",
-      "Cars with contamination and accumulated everyday dirt",
     ],
     extras: {
       heading: "OPTIONAL ADD-ONS",
@@ -281,45 +286,58 @@ export const packagesData: PackageData[] = [
         "Excessive Pet Hair Removal – POA",
       ],
     },
+    upgrade: {
+      heading: "Long-Term Paint Protection Upgrade — £60",
+      description:
+        "Upgrade to 8–12 months of potential paint protection. The standard ceramic hand polish is replaced with a dedicated hand finishing polish, followed by paint preparation and an application of a synthetic paint sealant wax.",
+      benefits: [
+        "Long-lasting paint protection",
+        "Enhanced gloss and slickness",
+        "Excellent water repellency",
+        "Easier ongoing maintenance",
+      ],
+      rowLabel: "SHAKEN, NOT STIRRED PLUS (8–12 month protection)",
+      prices: { small: "£250", medium: "£280", large: "£300", xl: "£320" },
+    },
     note:
-      "Approximately 4–6 hours for vehicles in average condition. This is a light hand-applied gloss and protection treatment, not a machine paint correction. Excessively dirty vehicles or extensive extraction requirements may need an individual quotation.",
+      "Available mobile or at our detailing unit. Prices are based on vehicle size and condition. Excessive contamination, pet hair and heavy staining may incur additional charges. Protection durability depends on vehicle usage and maintenance.",
     durationDisplay: "Half Day or Full Day | Mobile or Unit",
     imageUrl: "/packages/shaken-not-stirred.webp",
-    pricingBySize: { small: "£180", medium: "£200", large: "£220", xl: "£250" },
+    pricingBySize: { small: "£190", medium: "£220", large: "£240", xl: "£260" },
   },
   {
     id: "spectre",
     category: "maintenance",
-    title: "MAINTENANCE DETAIL",
+    title: "MAINTENANCE VALET",
     tagline: "SPECTRE",
     summary:
-      "A regular interior and exterior detail designed to maintain a high standard of cleanliness and protection after an initial preparation service. Typical duration 2.5–3 hours.",
+      "A regular interior and exterior valet designed to preserve your vehicle's appearance, condition and existing protection. Ideal for keeping your vehicle consistently clean and well-presented, preventing the build-up of dirt and reducing the need for future deep cleaning.\n\nRecommended every 4–8 weeks.",
     sections: [
       {
         heading: "EXTERIOR",
         items: [
-          "Everything included in our 007 Exterior Safe Wash",
-          "Paintwork decontamination where necessary",
-          "Additional protection top-up as required",
+          "Wheels, tyres and arches cleaned",
+          "Thorough pre-wash and snow foam",
+          "Safe contact wash",
+          "Door shuts cleaned",
+          "Paintwork safely dried",
+          "Existing paint protection topped up where required",
+          "Exterior glass cleaned",
+          "Tyres and exterior trim dressed",
         ],
       },
       {
         heading: "INTERIOR",
         items: [
-          "Complete interior vacuum, including boot",
-          "Carpets & floor mats cleaned",
-          "Dashboard, trims & interior surfaces detailed",
-          "Vents, switches & centre console cleaned",
-          "UV-protective interior dressing applied where appropriate",
-          "Interior & exterior glass cleaned",
-          "Door shuts & jambs cleaned & protected",
+          "Interior and boot vacuumed",
+          "Carpets and floor mats cleaned",
+          "Fabric and leather upholstery maintained",
+          "Dashboard, plastics and interior trim cleaned",
+          "Vents, crevices and centre console cleaned",
+          "Interior glass cleaned",
+          "Interior finishing touches",
         ],
       },
-    ],
-    idealFor: [
-      "Vehicles already brought up to an appropriate standard",
-      "Customers seeking regular 6–8 week upkeep",
-      "Maintaining ceramic coatings and previously protected paintwork",
     ],
     note:
       "Maintenance pricing assumes the vehicle is already in good condition. Deep upholstery extraction, heavy contamination and restoration work are not included as routine maintenance.",
@@ -327,44 +345,12 @@ export const packagesData: PackageData[] = [
     imageUrl: "/packages/spectre.webp",
     pricingBySize: { small: "£80", medium: "£90", large: "£100", xl: "£120" },
   },
-  {
-    id: "007",
-    category: "maintenance",
-    title: "EXTERIOR SAFE WASH",
-    tagline: "007",
-    summary:
-      "A careful exterior maintenance wash for vehicles already prepared and maintained to a high standard. Designed to preserve the finish and existing protection between more comprehensive details. Typical duration 1.5–2 hours.",
-    sections: [
-      {
-        heading: "EXTERIOR",
-        items: [
-          "Safe pre-wash & snow foam",
-          "Two-bucket contact wash",
-          "Wheels, arches & exhaust tips cleaned",
-          "Intricate areas cleaned using soft brushes",
-          "Paint protection topped up where required (up to three months of protection)",
-          "Tyres & exterior trims dressed",
-          "Plush towel & air-assisted drying",
-        ],
-      },
-    ],
-    idealFor: [
-      "Existing maintenance clients",
-      "Well-maintained and previously prepared vehicles",
-      "Regular exterior upkeep between more intensive services",
-    ],
-    note:
-      "Available only for vehicles already meeting our maintenance standard. Heavier contamination or neglected finishes require an initial detail or separate quotation.",
-    durationDisplay: "Approx. 1.5–2 Hours | Mobile",
-    imageUrl: "/packages/exterior-wash.webp",
-    pricingBySize: { small: "£50", medium: "£55", large: "£65", xl: "£75" },
-  },
 ];
 
 export const categoryLabels: Record<PackageData["category"], string> = {
   "machine-polishing": "Paint Correction and Gloss Enhancements",
-  "deep-clean": "Premium Detailing",
-  maintenance: "Maintenance",
+  "deep-clean": "Premium Valeting",
+  maintenance: "Maintenance Valeting",
 };
 
 export function getPackageByCategoryAndId(
@@ -386,7 +372,9 @@ export function getPricingRows(
     }));
   }
   if (pkg.pricingBySize) {
-    return [{ label: name, prices: pkg.pricingBySize }];
+    const rows = [{ label: name, prices: pkg.pricingBySize }];
+    if (pkg.upgrade) rows.push({ label: pkg.upgrade.rowLabel, prices: pkg.upgrade.prices });
+    return rows;
   }
   return [];
 }

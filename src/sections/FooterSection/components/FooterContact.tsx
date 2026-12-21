@@ -21,13 +21,13 @@ export const FooterContact = () => {
           href="/deep-cleans/"
           className="text-[15px] box-border caret-transparent leading-6 text-white/80 hover:text-white md:text-base"
         >
-          Full Detail & Protection
+          Premium Full Valeting
         </a>
         <a
           href="/maintenance/"
           className="text-[15px] box-border caret-transparent leading-6 text-white/80 hover:text-white md:text-base"
         >
-          Maintenance
+          Maintenance Valeting
         </a>
       </nav>
     </div>
