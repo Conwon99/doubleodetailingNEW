@@ -3,7 +3,7 @@ export const WhyChooseHeadlightRestorationSection = () => {
     <section className="bg-white box-border caret-transparent py-[60px] md:py-[100px]">
       <div className="box-border caret-transparent max-w-[1204px] mx-auto px-5 md:px-8">
         <div className="box-border caret-transparent gap-x-7 flex flex-col justify-between gap-y-7 md:gap-x-10 md:flex-row md:gap-y-10">
-          <div className="box-border caret-transparent gap-y-4 flex flex-col w-full max-w-full md:max-w-none md:w-auto md:max-w-[700px]">
+          <div className="box-border caret-transparent gap-y-4 flex flex-col w-full max-w-full md:w-1/2 md:shrink-0">
             <div className="box-border caret-transparent blur-0 h-[300px] w-full overflow-hidden rounded-2xl md:h-[600px] md:w-full">
               <img src="/services/headlight-polishing-before-after-mini.webp" sizes="(max-width: 767px) 100vw, 700px" alt="Mini headlight before and after polishing and protection by Double O Detailing" className="box-border caret-transparent inline-block h-full max-w-full object-cover w-full" />
             </div>
