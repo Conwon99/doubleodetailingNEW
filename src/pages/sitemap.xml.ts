@@ -11,7 +11,7 @@ const staticPages: string[] = [
   "reviews",
   "ceramic-coatings",
   "contact",
-  "deep-cleans",
+  "premium-valeting",
   "engine-bay-detailing",
   "gallery",
   "headlight-restoration",
@@ -47,7 +47,7 @@ function getPriority(path: string): string {
   if (
     [
       "ceramic-coatings",
-      "deep-cleans",
+      "premium-valeting",
       "machine-polishing",
       "maintenance",
       "headlight-restoration",

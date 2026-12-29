@@ -14,13 +14,22 @@ export const AboutPageAbout = () => {
             <div className="box-border caret-transparent gap-x-[18px] flex blur-0 flex-col max-w-[488px] gap-y-[18px] md:gap-x-5 md:gap-y-5">
               <div className="text-gray-700 box-border caret-transparent space-y-4">
                 <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
-                  At Double-O Detailing, we're passionate about restoring and protecting vehicles to the highest standard. Based at our private unit in Killearn, we provide paint correction, ceramic coatings and full details across Loch Lomond, Bearsden, Milngavie and Glasgow North, with mobile appointments available seasonally. As an independent detailing specialist, we pride ourselves on quality, attention to detail, and customer satisfaction.
+                  At Double-O Detailing, we specialise in enhancing, restoring and protecting vehicles through professional detailing and long-term vehicle care.
                 </div>
                 <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
-                  Every car we work on receives the same level of care and precision—whether it's a maintenance wash or a full paint correction and ceramic coating. For maintenance details and valets, our fully equipped mobile setup brings the service to you. With our own water and power supply, we make the process convenient and hassle-free, saving you time while ensuring your vehicle looks its absolute best.
+                  Operating from our private detailing studio in Killearn, we serve customers across Loch Lomond, Bearsden, Milngavie, Stirling and the surrounding Glasgow areas. Our services range from premium valeting, maintenance valeting and detailing, to machine polishing, paint correction and ceramic coatings.
                 </div>
                 <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
-                  From exterior polishing to deep interior cleaning, we use premium products and proven techniques to deliver lasting results. At Double-O Detailing, your car is our mission—and your satisfaction is our guarantee.
+                  As an independent detailing business, we take pride in our workmanship, attention to detail and personal approach. Every vehicle is treated with the same care and precision, regardless of its age, value or condition.
+                </div>
+                <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
+                  Our fully equipped mobile detailing service offers the convenience of professional vehicle care at your home or workplace. With our own water and power supply, we make maintaining your vehicle as straightforward as possible.
+                </div>
+                <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
+                  Using premium products, specialist equipment and proven techniques, our focus is on delivering exceptional finishes, lasting protection and maintaining the condition of your vehicle for years to come.
+                </div>
+                <div className="text-[15px] box-border caret-transparent leading-6 md:text-base font-bold text-black">
+                  Your car. Our mission.
                 </div>
                 {/* Certification and qualification cards */}
                 <div className="mt-8 pt-6 border-t border-neutral-200">

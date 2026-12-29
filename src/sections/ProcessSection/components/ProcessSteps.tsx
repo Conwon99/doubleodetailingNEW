@@ -13,7 +13,7 @@ export const ProcessSteps = () => {
         imageUrl="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop"
         imageAlt="At your home or our unit"
         title="02. Mobile & unit-based appointments."
-        description="In season (weather permitting) we come to you with our own power and water. Otherwise, and for 3-year ceramic coatings, the work is done at our private unit in Killearn. Please remove any belongings from your vehicle before we begin."
+        description={"Premium Valeting and maintenance services are available at your home, workplace or our private unit in Killearn. Our mobile setup includes its own water and power supply, weather permitting.\n\nMachine polishing, paint correction and ceramic coatings are carried out at our unit.\n\nPlease remove personal belongings before your appointment."}
       />
       <ProcessCard
         imageUrl="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop"

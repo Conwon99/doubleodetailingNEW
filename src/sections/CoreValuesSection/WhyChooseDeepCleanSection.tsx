@@ -20,15 +20,15 @@ export const WhyChooseDeepCleanSection = () => {
             <div className="box-border caret-transparent mt-[18px] mb-4 md:mt-5">
               <h2 className="text-3xl font-bold box-border caret-transparent tracking-[-0.52px] leading-[35px] md:text-[52px] md:leading-[62px] font-refrigerator uppercase">
                 <span className="text-3xl box-border caret-transparent leading-[35px] font-refrigerator uppercase md:text-[52px] md:leading-[62px]">Why</span>{" "}
-                <span className="font-refrigerator uppercase">Choose Our Deep Cleans?</span>
+                <span className="font-refrigerator uppercase">Choose Our Premium Full Valet?</span>
               </h2>
             </div>
             <div className="text-gray-700 box-border caret-transparent space-y-4">
               <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
-                Our full detail gives your vehicle a thorough refresh inside and out. We use safe methods and quality products to clean every area—from paint and wheels to interior upholstery, dash, and glass—so your car looks and feels immaculate.
+                Our Premium Full Valet gives your vehicle a thorough refresh inside and out. We use safe methods and quality products to clean every area—from paint and wheels to interior upholstery, dash, and glass—so your car looks and feels immaculate.
               </div>
               <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
-                Whether you need a one-off full detail or regular maintenance, we tailor the service to your vehicle and schedule. Mobile appointments are available in season with our own water and power, or bring the car to our Killearn unit, so you can get on with your day while we take care of the rest.
+                Whether you need a one-off full valet or regular maintenance, we tailor the service to your vehicle and schedule. Mobile appointments are available in season with our own water and power, or bring the car to our Killearn unit, so you can get on with your day while we take care of the rest.
               </div>
             </div>
             <div className="box-border caret-transparent mt-7 md:mt-10">
@@ -54,7 +54,7 @@ export const WhyChooseDeepCleanSection = () => {
                     </div>
                   </div>
                   <div className="text-[15px] box-border caret-transparent leading-6 text-gray-700 md:text-base">
-                    Mobile Service - We bring the full deep clean to your home or workplace
+                    Mobile Service - We bring the full valet to your home or workplace
                   </div>
                 </div>
                 <div className="box-border caret-transparent gap-x-3 flex items-start gap-y-2">

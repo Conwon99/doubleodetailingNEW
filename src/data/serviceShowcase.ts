@@ -347,25 +347,25 @@ export const ceramicCoating: ServiceShowcase = {
   ],
 };
 
-export const fullDetail: ServiceShowcase = {
-  label: "Full detail",
+export const premiumFullValet: ServiceShowcase = {
+  label: "Premium full valet",
   beforeAfter: [
-    img("bentley-full-detail-before-after", "Bentley Continental GT before and after a full detail", 1080, 1080),
-    img("wheel-full-detail-before-after", "Alloy wheel before and after deep cleaning during a full detail", 1080, 1080),
-    img("interior-full-detail-before-after", "Rear seats and carpets before and after an interior deep clean", 1080, 1080),
+    img("bentley-full-detail-before-after", "Bentley Continental GT before and after a premium full valet", 1080, 1080),
+    img("wheel-full-detail-before-after", "Alloy wheel before and after a premium full valet", 1080, 1080),
+    img("interior-full-detail-before-after", "Rear seats and carpets before and after a premium full valet", 1080, 1080),
   ],
   jobs: [
     {
       title: "Porsche Macan GTS",
-      services: "Full interior and exterior detail",
+      services: "Premium Full Valet",
       intro:
         "This Porsche Macan GTS is used regularly, with the owner looking for a thorough interior and exterior refresh without the need for machine paint correction.",
       bulletGroups: [
         {
           items: [
-            "Comprehensive exterior deep clean and decontamination where required.",
+            "Comprehensive exterior clean and decontamination where required.",
             "Paintwork cleaned and protected to help maintain its existing finish.",
-            "Thorough interior detail, including upholstery, carpets and frequently touched surfaces.",
+            "Thorough interior valet, including upholstery, carpets and frequently touched surfaces.",
             "Interior surfaces refreshed to maintain a clean, comfortable cabin.",
             "Protection applied to help make future maintenance easier.",
           ],
@@ -374,15 +374,15 @@ export const fullDetail: ServiceShowcase = {
       outcome:
         "A practical option for owners who want to keep their everyday vehicle looking and feeling its best without committing to a paint correction package.",
       images: [
-        img("porsche-macan-gts-full-detail-1", "Blue Porsche Macan GTS after a full interior and exterior detail", 1400, 1058),
-        img("porsche-macan-gts-full-detail-interior", "Porsche Macan GTS rear cabin after an interior deep clean", 1050, 1400),
+        img("porsche-macan-gts-full-detail-1", "Blue Porsche Macan GTS after a premium full valet", 1400, 1058),
+        img("porsche-macan-gts-full-detail-interior", "Porsche Macan GTS rear cabin after a premium full valet", 1050, 1400),
       ],
     },
     {
       title: "Audi Q7",
-      services: "Full detail, family vehicle care",
+      services: "Premium Full Valet, family vehicle care",
       intro:
-        "A family-used Audi Q7 brought in for a comprehensive interior and exterior detail, focusing on keeping the vehicle clean, comfortable and protected against everyday use.",
+        "A family-used Audi Q7 brought in for a Premium Full Valet, focusing on keeping the vehicle clean, comfortable and protected against everyday use.",
       bulletGroups: [
         {
           items: [
@@ -397,23 +397,23 @@ export const fullDetail: ServiceShowcase = {
       outcome:
         "An ideal service for busy families wanting to maintain their vehicle's condition without the need for machine polishing.",
       images: [
-        img("audi-q7-full-detail-1", "White Audi Q7 after a full detail", 787, 1400),
-        img("audi-q7-full-detail-interior-1", "Audi Q7 front cabin with the door open after interior detailing", 1400, 1333),
-        img("audi-q7-full-detail-interior-2", "Audi Q7 rear seats after a family-car interior deep clean", 1050, 1400),
+        img("audi-q7-full-detail-1", "White Audi Q7 after a premium full valet", 787, 1400),
+        img("audi-q7-full-detail-interior-1", "Audi Q7 front cabin with the door open after a premium full valet", 1400, 1333),
+        img("audi-q7-full-detail-interior-2", "Audi Q7 rear seats after a premium full valet", 1050, 1400),
       ],
     },
     {
       title: "Mercedes-Benz GLE",
-      services: "Full detail, ceramic coating refresh",
+      services: "Premium Full Valet, ceramic coating refresh",
       intro:
         "This Mercedes-Benz GLE demonstrates how a Premium Full Valet can also benefit vehicles already protected with a ceramic coating. Over time, road film and contamination can build up on the surface, reducing the coating's water-repellent behaviour and making it appear less effective.",
       bulletGroups: [
         {
           items: [
-            "Thorough exterior deep clean using coating-safe methods.",
+            "Thorough exterior clean using coating-safe methods.",
             "Appropriate chemical decontamination to help remove accumulated road film and bonded contamination.",
             "Existing ceramic protection refreshed where appropriate, helping restore water repellency.",
-            "Comprehensive interior detail to bring the cabin back to a high standard.",
+            "Comprehensive interior valet to bring the cabin back to a high standard.",
             "Vehicle prepared for easier ongoing maintenance.",
           ],
         },
@@ -421,8 +421,8 @@ export const fullDetail: ServiceShowcase = {
       outcome:
         "A useful service for ceramic-coated vehicles requiring more attention than a routine maintenance wash, without automatically needing a new coating.",
       images: [
-        img("mercedes-gle-full-detail", "Black Mercedes-Benz GLE after a full detail and ceramic coating refresh", 1174, 952),
-        img("mercedes-gle-full-detail-carpet", "Mercedes-Benz GLE floor mat after interior detailing", 1050, 1400),
+        img("mercedes-gle-full-detail", "Black Mercedes-Benz GLE after a premium full valet and ceramic coating refresh", 1174, 952),
+        img("mercedes-gle-full-detail-carpet", "Mercedes-Benz GLE floor mat after a premium full valet", 1050, 1400),
       ],
     },
   ],
@@ -438,7 +438,7 @@ export const fullDetail: ServiceShowcase = {
       quote:
         "Amazing and brilliant car detailing service from Gordy at Double O Detailing. He arrived on time, was polite and professional, and the full interior and exterior detail has made the car look brand new. If you’re looking for mobile car detailing in the local area, I honestly couldn’t recommend him enough. One of the best professional car detailers I’ve used.",
       name: "Bax G.",
-      service: "Deep cleans and maintenance",
+      service: "Full valets and maintenance",
       vehicle: "Land Rover Defender 110",
     },
   ],
@@ -446,7 +446,7 @@ export const fullDetail: ServiceShowcase = {
     {
       question: "What's included in a Premium Full Valet?",
       answer:
-        "A comprehensive interior and exterior deep clean, including full chemical decontamination, carpet and mat extraction, interior detailing and a ceramic hand polish with paint protection. An 8–12 month paint protection upgrade is available for £60.",
+        "A comprehensive interior and exterior valet, including full chemical decontamination, carpet and mat extraction, interior detailing and a ceramic hand polish with paint protection. An 8–12 month paint protection upgrade is available for £60.",
     },
     {
       question: "What's the difference between a Premium Full Valet and a Maintenance Valet?",

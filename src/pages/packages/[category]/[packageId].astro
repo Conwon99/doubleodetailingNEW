@@ -26,7 +26,7 @@ const categoryLabel = categoryLabels[categoryId];
 /** Package categories now live on their service page (old /packages/{category}/ URLs 301 there) */
 const categoryServicePath: Record<PackageData["category"], string> = {
   "machine-polishing": "/machine-polishing/#packages",
-  "deep-clean": "/deep-cleans/#packages",
+  "deep-clean": "/premium-valeting/#packages",
   maintenance: "/maintenance/#packages",
 };
 const sentence = (t: string) => t.charAt(0) + t.slice(1).toLowerCase();
@@ -40,11 +40,6 @@ const description =
   pkg.summary.slice(0, 155) + (pkg.summary.length > 155 ? "…" : "");
 const canonical = `https://doubleodetailing.co.uk/packages/${categoryId}/${pkg.id}/`;
 const packageGalleries: Record<string, { src: string; alt: string }[]> = {
-  "casino-royale": [
-    { src: "/packages/casino-royale-gallery-1.jpeg", alt: "Casino Royale photo 1" },
-    { src: "/packages/casino-royale-gallery-2.jpeg", alt: "Casino Royale photo 2" },
-    { src: "/packages/casino-royale-gallery-3.jpeg", alt: "Casino Royale photo 3" },
-  ],
   "no-time-to-die": [
     { src: "/packages/no-time-to-die-gallery-bmw-5-series.webp", alt: "Grey BMW 5 Series Touring after a No Time to Die gloss enhancement" },
     { src: "/packages/no-time-to-die-gallery-mercedes-glc.webp", alt: "White Mercedes-Benz GLC after a No Time to Die gloss enhancement" },

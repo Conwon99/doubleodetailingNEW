@@ -38,7 +38,7 @@ export const ServicePageServices = ({ heading = "Browse our services." }: Servic
                 iconAlt="Icon"
               />
               <ServiceCard
-                href="/deep-cleans/"
+                href="/premium-valeting/"
                 imageUrl="/services/full-detail-bentley.webp"
                 imageSizes="(max-width: 767px) 100vw, 740px"
                 title="Premium Full Valeting"

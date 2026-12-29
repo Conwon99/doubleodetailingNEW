@@ -18,7 +18,7 @@ export const FooterContact = () => {
           Ceramic Coatings
         </a>
         <a
-          href="/deep-cleans/"
+          href="/premium-valeting/"
           className="text-[15px] box-border caret-transparent leading-6 text-white/80 hover:text-white md:text-base"
         >
           Premium Full Valeting

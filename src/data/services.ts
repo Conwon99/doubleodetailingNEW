@@ -25,7 +25,7 @@ export const services: Service[] = [
     imageUrl: "/services/ceramic-coatings-mini.webp",
   },
   {
-    slug: "deep-cleans",
+    slug: "premium-valeting",
     title: "Premium Full Valeting",
     shortDescription:
       "A comprehensive interior and exterior deep clean that restores cleanliness, enhances gloss and protects your vehicle, with an 8–12 month paint protection upgrade available.",

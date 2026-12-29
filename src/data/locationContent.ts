@@ -37,7 +37,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Killearn is where our workshop is, so it's the easiest place in our area for us to get to. Short notice slots and follow-up visits are simplest to arrange here.",
       "The roads around the village are a mix of the A875, the A81 and narrow country lanes, so cars pick up mud and road film quickly, particularly through autumn and winter. A full detail with a decontamination wash followed by a sealant or ceramic layer makes the next few months of cleaning far quicker.",
     ],
-    focusServices: ["deep-cleans", "ceramic-coatings", "maintenance"],
+    focusServices: ["premium-valeting", "ceramic-coatings", "maintenance"],
     recentJobs: [],
   },
   balfron: {
@@ -47,7 +47,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Balfron is a couple of miles up the road from our Killearn workshop, so it's one of the quickest places for us to reach.",
       "A lot of cars here spend time on farm tracks and single-track roads, which means mud in the arches and on the sills and grit in the footwells. Our full detail covers the arches and the interior as well as the paintwork, and an interior fabric coating makes muddy boots and dogs much easier to live with.",
     ],
-    focusServices: ["deep-cleans", "interior-fabric-coating", "maintenance"],
+    focusServices: ["premium-valeting", "interior-fabric-coating", "maintenance"],
     recentJobs: [],
   },
   drymen: {
@@ -57,7 +57,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Drymen is just a few miles west of our workshop, on the way towards Balmaha and the east side of Loch Lomond.",
       "Between the A811, the Balmaha road and the trailhead car parks, cars round here see a lot of mud, gravel dust and tree sap. If the paint has gone flat or swirled, a gloss enhancement brings it back, and a ceramic coating keeps sap and dirt from bonding to it afterwards.",
     ],
-    focusServices: ["machine-polishing", "ceramic-coatings", "deep-cleans"],
+    focusServices: ["machine-polishing", "ceramic-coatings", "premium-valeting"],
     recentJobs: [],
   },
   milngavie: {
@@ -67,7 +67,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Milngavie sits between our Killearn workshop and Glasgow, about seven miles away, so it fits easily into our week.",
       "Most cars here are daily drivers doing the school run and the commute into the city, so the usual wear is stone chips on the front, swirls from automatic car washes and well-used interiors. A regular maintenance clean every few weeks keeps on top of it without needing a full detail each time.",
     ],
-    focusServices: ["maintenance", "machine-polishing", "deep-cleans"],
+    focusServices: ["maintenance", "machine-polishing", "premium-valeting"],
     recentJobs: [],
   },
   bearsden: {
@@ -87,7 +87,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Balloch sits at the southern tip of Loch Lomond, about nine miles west of our workshop.",
       "Cars here that live outside under trees end up covered in sap and bird droppings, and both will etch into clear coat if they're left. We remove them safely during a full detail, polish out any marks they've left behind and then add a protective layer so the next lot washes off.",
     ],
-    focusServices: ["deep-cleans", "machine-polishing", "ceramic-coatings"],
+    focusServices: ["premium-valeting", "machine-polishing", "ceramic-coatings"],
     recentJobs: [],
   },
   dumbarton: {
@@ -97,7 +97,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Dumbarton is about ten miles from our Killearn workshop, along the A82 corridor.",
       "Cars that do a lot of A82 and Erskine Bridge miles end up with stone chips, tar spots and dull, oxidised headlights. We remove the tar, restore the lenses so the beam pattern isn't scattered, and seal the front end to slow the next round of damage down.",
     ],
-    focusServices: ["headlight-restoration", "deep-cleans", "machine-polishing"],
+    focusServices: ["headlight-restoration", "premium-valeting", "machine-polishing"],
     recentJobs: [],
   },
   helensburgh: {
@@ -107,7 +107,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Helensburgh is the furthest of our regular areas, about fourteen miles west of our workshop on the Firth of Clyde.",
       "Being right on the water, cars here are exposed to salt air all year as well as to road salt in winter, and that speeds up corrosion on exposed metal and fading on soft tops and trim. We pay extra attention to the underside of the arches and the brightwork, and for convertibles a soft top clean and re-proof is worth doing every year.",
     ],
-    focusServices: ["soft-top-restoration", "ceramic-coatings", "deep-cleans"],
+    focusServices: ["soft-top-restoration", "ceramic-coatings", "premium-valeting"],
     recentJobs: [],
   },
   alexandria: {
@@ -118,7 +118,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Alexandria is in the Vale of Leven, between Balloch and Dumbarton, about nine miles west of our Killearn workshop.",
       "If your car doubles as dog transport for walks along the River Leven or up to the loch, the inside probably needs more work than the outside. Our full valet shampoos and extracts the carpets and mats and detail-cleans the seats, with pet hair removal and an ozone odour treatment available as add-ons. An interior fabric coating afterwards makes the next round of muddy paws far easier to clean up.",
     ],
-    focusServices: ["deep-cleans", "interior-fabric-coating", "maintenance"],
+    focusServices: ["premium-valeting", "interior-fabric-coating", "maintenance"],
     recentJobs: [],
   },
   bishopbriggs: {
@@ -129,7 +129,7 @@ export const locationContent: Record<string, LocationContent> = {
       "Bishopbriggs is on the north edge of Glasgow, about eleven miles south-east of our Killearn workshop, and we also cover nearby Kirkintilloch, Lenzie and Torrance.",
       "Cars here tend to rack up motorway miles on the M80 and through the city, which means traffic film, brake dust baked onto the wheels and headlights that have gone yellow and cloudy. Headlight restoration brings cloudy lenses back to clear, and a mobile maintenance valet every few weeks keeps a daily driver clean without having to go near a brush car wash.",
     ],
-    focusServices: ["headlight-restoration", "maintenance", "deep-cleans"],
+    focusServices: ["headlight-restoration", "maintenance", "premium-valeting"],
     recentJobs: [],
   },
   stirling: {
