@@ -10,7 +10,7 @@ export const ProcessSectionDeepClean = () => {
               <div className="font-medium box-border caret-transparent leading-[22px]">Process</div>
             </div>
             <h2 className="text-3xl font-bold box-border caret-transparent tracking-[-0.52px] leading-[35px] md:text-[52px] md:leading-[62px] font-refrigerator uppercase">
-              How Our Deep Clean Works
+              How Our Premium Full Valet Works
             </h2>
           </div>
           <ProcessStepsDeepClean />

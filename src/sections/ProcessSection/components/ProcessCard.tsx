@@ -20,7 +20,7 @@ export const ProcessCard = (props: ProcessCardProps) => {
         <div className="text-2xl font-bold box-border caret-transparent leading-[30px] md:text-[32px] md:leading-10 font-refrigerator uppercase">
           {props.title}
         </div>
-        <div className="text-[15px] box-border caret-transparent leading-6 md:text-base">
+        <div className="text-[15px] box-border caret-transparent leading-6 whitespace-pre-line md:text-base">
           {props.description}
         </div>
       </div>

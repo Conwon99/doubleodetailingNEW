@@ -249,13 +249,13 @@ export const packagesData: PackageData[] = [
     title: "PREMIUM FULL VALET",
     tagline: "SHAKEN, NOT STIRRED",
     summary:
-      "A comprehensive interior and exterior deep clean designed to restore cleanliness, enhance paintwork gloss and provide protection. Ideal for vehicles requiring more than routine maintenance, leaving your vehicle looking refreshed, feeling cleaner and easier to maintain.\n\n8–12 month paint protection upgrade available.",
+      "A comprehensive interior and exterior valet designed to restore cleanliness, enhance paintwork gloss and provide protection. Ideal for vehicles requiring more than routine maintenance, leaving your vehicle looking refreshed, feeling cleaner and easier to maintain.\n\n8–12 month paint protection upgrade available.",
     sections: [
       {
         heading: "EXTERIOR",
         items: [
           "Thorough pre-wash and safe contact wash",
-          "Wheels, tyres and arches deep cleaned",
+          "Wheels, tyres and arches thoroughly cleaned",
           "Door shuts cleaned and protected",
           "Full chemical decontamination",
           "Gentle clay treatment where required",
@@ -268,7 +268,7 @@ export const packagesData: PackageData[] = [
         heading: "INTERIOR",
         items: [
           "Thorough interior and boot vacuum",
-          "Carpets and floor mats deep cleaned and extracted",
+          "Carpets and floor mats thoroughly cleaned and extracted",
           "Fabric upholstery cleaned",
           "Leather upholstery cleaned with the correct cleaner and conditioned where appropriate",
           "Dashboard, plastics and interior trim cleaned and dressed",

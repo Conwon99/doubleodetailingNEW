@@ -18,7 +18,7 @@ export const ProcessStepsDeepClean = () => {
       <ProcessCard
         imageUrl=""
         imageAlt="Interior"
-        title="03. Interior deep clean."
+        title="03. Full interior valet."
         description="We vacuum and clean all interior surfaces—seats, carpets, dash, console, and door cards. Upholstery is treated appropriately for fabric or leather, and glass is cleaned inside and out."
       />
       <ProcessCard
