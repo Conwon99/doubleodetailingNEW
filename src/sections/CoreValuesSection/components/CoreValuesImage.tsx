@@ -1,6 +1,6 @@
 export const CoreValuesImage = () => {
   return (
-    <div className="box-border caret-transparent gap-y-4 flex flex-col w-full max-w-full md:max-w-none md:w-auto md:max-w-[700px]">
+    <div className="box-border caret-transparent gap-y-4 flex flex-col w-full max-w-full md:w-1/2 md:shrink-0">
       <div className="box-border caret-transparent blur-0 h-[300px] w-full overflow-hidden rounded-2xl md:h-[600px] md:w-full">
         <img
           src="/gordie-with-vehicle.jpg"
